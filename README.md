@@ -19,6 +19,14 @@ A Model Context Protocol server that puts the Indonesian stock market inside Cla
 MCP client: broker flow (bandarmology), quotes, order book, fundamentals, screeners, alerts, and
 chart drawing through your own Stockbit account. 138 tools in 17 families, on npm.
 
+## Web project
+
+**[Clockout](https://github.com/Garit32/Clockout)** · PHP, MySQL, JavaScript
+A workplace review website for Indonesia. Verified workers review their employers anonymously, so job
+seekers can check a company before they apply. Scores combine star ratings with sentiment analysis of
+the review text, and a checker looks for red flags in job ads. Final project for my Web Programming
+course, built around UN SDG 8 (decent work).
+
 ## Research projects (private while in progress)
 
 **idx-ml** · Python, LightGBM, SQLite
